@@ -1,0 +1,6 @@
+chaos=0.0   recovery=True  {'tasks': 36, 'passed': 33, 'success_rate': 91.7, 'mean_steps': 6.8, 'mean_seconds': 0.53}
+chaos=0.0   recovery=False {'tasks': 36, 'passed': 30, 'success_rate': 83.3, 'mean_steps': 5.6, 'mean_seconds': 0.46}
+chaos=0.15  recovery=True  {'tasks': 36, 'passed': 33, 'success_rate': 91.7, 'mean_steps': 7.8, 'mean_seconds': 0.56}
+chaos=0.15  recovery=False {'tasks': 36, 'passed': 10, 'success_rate': 27.8, 'mean_steps': 2.6, 'mean_seconds': 0.25}
+chaos=0.3   recovery=True  {'tasks': 36, 'passed': 33, 'success_rate': 91.7, 'mean_steps': 8.5, 'mean_seconds': 0.6}
+chaos=0.3   recovery=False {'tasks': 36, 'passed': 2, 'success_rate': 5.6, 'mean_steps': 2.0, 'mean_seconds': 0.19}
